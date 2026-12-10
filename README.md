@@ -33,10 +33,10 @@ Three business questions were analysed:
 Python, Pandas, SQLite and SQL.
 
 ## Important Note
-All data is fictional and created for learning and demonstration.
+All data is fictional sample data created for the MediPlus project.
 The findings should not be treated as actual pharmacy business results.
 
 ## Refresh Instructions
-Run the following command to regenerate the sample data and database:
+From the repository root, run the following command in PowerShell::
 
-    !python scripts/generate_data.py
+    python scripts/generate_data.py
